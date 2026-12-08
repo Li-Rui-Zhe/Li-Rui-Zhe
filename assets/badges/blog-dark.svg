@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="97" height="24" viewBox="0 0 97 24" role="img" aria-labelledby="title">
+  <title id="title">✍️ 我的博客</title>
+  <text x="0" y="17" font-family="Apple Color Emoji, Segoe UI Emoji, sans-serif" font-size="15">✍️</text>
+  <text x="22" y="16.5" fill="#e2eee1" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="600">我的博客</text>
+  <path d="M23 21q22-2.6 57-1.4" fill="none" stroke="#a4c496" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="m85 11 6-6m-5 0h5v5" fill="none" stroke="#c8b0db" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
